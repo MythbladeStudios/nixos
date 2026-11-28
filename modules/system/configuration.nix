@@ -19,6 +19,7 @@
     settings.experimental-features = [ "nix-command" "flakes" ];
     channel.enable = false;
     optimise.automatic = true;
+    extraOptions = "!include /etc/nix/access-tokens.conf";
   };
 
   documentation = {
