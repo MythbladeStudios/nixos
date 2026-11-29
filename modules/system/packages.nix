@@ -26,7 +26,6 @@
   hjem.users.${username}.packages = with pkgs; [
     aseprite # pixel art
     blockbench
-    cine # video player
     decibels # audio player
     equibop # discord client
     # fluxer | waiting for it to be packaged
@@ -42,6 +41,7 @@
     papers # document viewer
     proton-vpn
     # rpi-imager
+    showtime # video player
   ];
 
   environment.systemPackages = with pkgs; [

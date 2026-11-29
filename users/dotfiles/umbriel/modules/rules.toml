@@ -41,8 +41,8 @@ default_floating = true
 
 [[window_rule]]
 match.app_id = [
-  "^io[.]github[.]diegopvlk[.]Cine$", # Video Player
   "^org[.]gnome[.]Loupe$", # Image Viewer
+  "^org[.]gnome[.]Showtime$", # Video Player
   "^org[.]gnome[.]Snapshot$" # Camera
 ]
 

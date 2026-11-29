@@ -5,7 +5,7 @@ let
   filemanager = "dev.noctalia.luciole.desktop";
   texteditor = "org.gnome.TextEditor.desktop";
   imageviewer = "org.gnome.Loupe.desktop";
-  videoplayer = "io.github.diegopvlk.Cine.desktop";
+  videoplayer = "org.gnome.Showtime.desktop";
   audioplayer = "org.gnome.Decibels.desktop";
   pdfviewer = "org.gnome.Papers.desktop";
 in
