@@ -1,15 +1,15 @@
 [plugins]
 auto_update = "official"
 enabled = [
-  "yuuto/calculator",
+  "cleboost/ssh-launcher",
   "liamwh/emoji-picker",
   "nightwatch75/dns-switcher",
   "nightwatch75/file-search",
+  "noctalia/timer",
+  "noctalia/umbriel-companion",
   "ramosdetrigo/godot-provider",
   "rxtsel/portctl",
-  "cleboost/ssh-launcher",
-  "noctalia/timer",
-  "noctalia/umbriel-companion"
+  "yuuto/calculator"
 ]
 
 # Sources
@@ -26,11 +26,7 @@ kind = "git"
 location = "https://github.com/noctalia-dev/community-plugins"
 enabled = true
 
-# Plugin Settings
-
-[plugin_settings."yuuto/calculator"]
-panel_placement = "floating"
-angle_unit = "deg"
+# Settings
 
 [plugin_settings."nightwatch75/dns-switcher"]
 panel_placement = "floating"
@@ -39,12 +35,14 @@ providers = "cloudflare,opendns,adguard,quad9"
 [plugin_settings."nightwatch75/file-search"]
 search_folder = "/etc/nixos"
 
-# Offical Plugins
-
 [plugin_settings."noctalia/timer"]
 panel_placement = "floating"
 
 [plugin_settings."noctalia/umbriel-companion"]
 panel_placement = "floating"
 panel_layer = "overlay"
+
+[plugin_settings."yuuto/calculator"]
+panel_placement = "floating"
+angle_unit = "deg"
 
