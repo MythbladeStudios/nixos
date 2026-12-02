@@ -1,4 +1,4 @@
-{ pkgs, lib, username, ... }: {
+{ pkgs, lib, inputs, username, ... }: {
 
   imports = [
     ./bootloader.nix
@@ -39,6 +39,10 @@
   i18n.defaultLocale = "en_CA.UTF-8";
 
   boot.kernelPackages = pkgs.linuxPackages_latest;
-  system.stateVersion = "26.05";
+
+  system = {
+    stateVersion = "26.05";
+    configurationRevision = inputs.self.shortRev or inputs.self.dirtyShortRev or null;
+  };
 }
 
