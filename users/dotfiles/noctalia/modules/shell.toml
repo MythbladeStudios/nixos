@@ -33,7 +33,7 @@ show_caption = true
 mru = true
 
 [shell.mpris]
-blacklist = ["Ladybird", "librewolf"]
+blacklist = ["ladybird", "librewolf", "showtime"]
 
 [shell.greeter_sync]
 auto_sync = true
