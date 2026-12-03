@@ -7,6 +7,7 @@
   ];
 
   networking.hostName = "atelier-01";
+  system.stateVersion = "26.11";
 
   hardware.amdgpu = {
     initrd.enable = true;

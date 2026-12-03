@@ -6,6 +6,7 @@
   ];
 
   networking.hostName = "voyageur-02";
+  system.stateVersion = "26.05";
 
   hardware.graphics.extraPackages = with pkgs; [
     intel-media-driver # VA-API driver | moonlight dependency
