@@ -43,7 +43,7 @@ pinned = [
   "librewolf",
   "ladybird",
   "sonora",
-  "obsidian",
+  "md.obsidian.Obsidian",
   "blender",
   "blockbench"
 ]
@@ -72,7 +72,7 @@ pinned = [
   "steam",
   # "com.moulberry.pandoralauncher",
   "sonora",
-  "obsidian",
+  "md.obsidian.Obsidian",
   "equibop",
   "com.obsproject.Studio",
   "blockbench"
