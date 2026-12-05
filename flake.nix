@@ -45,7 +45,7 @@
     };
 
     yeetmouse = { # better mouse accel
-      url = "github:AndyFilter/YeetMouse?dir=nix";
+      url = "github:MythbladeStudios/YeetMouse?dir=nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

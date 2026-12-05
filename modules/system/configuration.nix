@@ -30,7 +30,7 @@
   users.users.${username} = {
     description = "Michael James";
     isNormalUser = true;
-    extraGroups = [ "input" "audio" "video" "wheel" "networkmanager" ]; # "yeetmouse"
+    extraGroups = [ "input" "audio" "video" "wheel" "networkmanager" "yeetmouse" ];
     shell = pkgs.fish;
     openssh.authorizedKeys.keys = [""]; # ssh-keygen on both atelier-01 and voyageur-02
   };

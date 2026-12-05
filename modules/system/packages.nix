@@ -14,7 +14,7 @@
     ../programs/sonora.nix # music player
     ../programs/starship.nix
     ../programs/steam.nix
-    # ../programs/yeetmouse.nix # better mouse acceleration | doesn't build atm
+    ../programs/yeetmouse.nix # better mouse acceleration
   ];
 
   programs = { # using ../users/dotfiles/noctalia & umbriel
