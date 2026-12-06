@@ -28,7 +28,7 @@ prefix = "emj"
 prefix = "power"
 
 [shell.launcher.providers.wallpaper]
-prefix = "wpapers"
+prefix = "walls"
 
 # Custom Prefixes
 
