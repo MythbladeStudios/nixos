@@ -9,7 +9,6 @@
     ./mimeapps.nix
     ./packages.nix
     ./portals.nix
-    ./security.nix
     ./services.nix
     ./session.nix
     ./zram.nix
