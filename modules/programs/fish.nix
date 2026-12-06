@@ -28,7 +28,7 @@
         alias cd-hjem "cd /etc/nixos/users"
         alias cd-noctalia "cd ${dotfiles}/noctalia"
         alias cd-umbriel "cd ${dotfiles}/umbriel"
-        alias cd-wpapers "cd ${dotfiles}/wallpapers"
+        alias cd-walls "cd ${dotfiles}/wallpapers"
 
         alias ncl "nh clean all --keep 5"
         alias nco "nix-store --optimize -vv"
