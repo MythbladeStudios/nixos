@@ -13,7 +13,6 @@
   };
 
   services = {
-    greetd.enable = true;
     power-profiles-daemon.enable = true;
     upower.enable = true;
     gvfs.enable = true;
