@@ -5,4 +5,5 @@ palette = true
 
 [effects]
 border = "border_gradient"
+max_fps = 5
 
