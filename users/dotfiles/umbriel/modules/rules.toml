@@ -1,10 +1,10 @@
-# Rules
+# rules
 
 [[window_rule]]
 opacity = 0.90
 blur = true
 
-# Full Width
+# full width
 
 [[window_rule]]
 match.app_id = [
@@ -15,7 +15,7 @@ match.app_id = [
 
 default_scrolling_extent = 1.0
 
-# Full Width | Opaque
+# full width | opaque
 
 [[window_rule]]
 match.app_id = [
@@ -26,24 +26,24 @@ default_scrolling_extent = 1.0
 opacity = 1.0
 blur = false
 
-# Floating
+# floating
 
 [[window_rule]]
 match.app_id = [
   "^org[.]gnome[.]Calculator$",
-  "^org[.]gnome[.]Decibels$", # Audio Player
+  "^org[.]gnome[.]Decibels$", # audio Player
   "^proton[.]vpn[.]app[.]gtk$"
 ]
 
 default_floating = true
 
-# Floating | Opaque
+# floating | opaque
 
 [[window_rule]]
 match.app_id = [
-  "^org[.]gnome[.]Loupe$", # Image Viewer
-  "^org[.]gnome[.]Showtime$", # Video Player
-  "^org[.]gnome[.]Snapshot$" # Camera
+  "^org[.]gnome[.]Loupe$", # image viewer
+  "^org[.]gnome[.]Showtime$", # video player
+  "^org[.]gnome[.]Snapshot$" # camera
 ]
 
 default_floating = true
@@ -55,13 +55,13 @@ blur = false
 match.title = "^LibreWolf - Choose User Profile$"
 default_floating = true
 
-[[window_rule]] # File Picker
+[[window_rule]] # file picker
 match.app_id = "^dev[.]noctalia[.]luciole$"
 match.is_dialog = true
 default_floating = true
 default_floating_size_px = { width = 800, height = 700 }
 
-# Steam
+# steam
 
 [[window_rule]]
 match.app_id = "^steam$"
@@ -70,7 +70,7 @@ default_floating = true
 opacity = 1.0
 blur = false
 
-[[window_rule]] # Main Steam Client
+[[window_rule]] # main steam client
 match.title = "^Steam$"
 match.app_id = "^steam$"
 default_floating = false
@@ -83,7 +83,7 @@ match.title = "^Friends List$"
 default_floating = false
 default_scrolling_extent = 0.25
 
-# Games
+# games
 
 [[window_rule]]
 match.app_id = [
@@ -103,14 +103,14 @@ blur = false
 vrr = "always"
 hdr = "auto"
 
-[[window_rule]] # Minecraft Loader Errors
+[[window_rule]] # minecraft loader errors
 match.app_id = "^com-moulberry-pandora-LaunchWrapper$"
 default_workspace = "2"
 default_floating = true
 
-# Workspaces
+# workspaces
 
-[[window_rule]] # Creative Things | DP-1 & eDP-1
+[[window_rule]] # creative things | DP-1 & eDP-1
 match.app_id = [
   "^Aseprite$",
   "^blender$",
@@ -123,7 +123,7 @@ default_scrolling_extent = 1.0
 opacity = 1.0
 blur = false
 
-[[window_rule]] # Minecraft Launcher | DP-2
+[[window_rule]] # minecraft launcher | DP-2
 match.app_id = "^PandoraLauncher$"
 default_workspace = "8"
 default_scrolling_extent = 1.0
@@ -133,7 +133,7 @@ match.app_id = "^com[.]obsproject[.]Studio$"
 default_workspace = "9"
 default_scrolling_extent = 1.0
 
-[[window_rule]] # Social | DP-2
+[[window_rule]] # social | DP-2
 match.app_id = [
   "^equibop$",
   "^fluxer$"
@@ -145,11 +145,11 @@ default_scrolling_extent = 1.0
 opacity = 1.0
 blur = false
 
-# Noctalia
+# noctalia
 
 [[window_rule]]
 match.app_id = [
-  "^dev[.]noctalia[.]Noctalia$", # Settings
+  "^dev[.]noctalia[.]Noctalia$", # settings
   "^dev[.]noctalia[.]UmbrielSharePicker$"
 ]
 

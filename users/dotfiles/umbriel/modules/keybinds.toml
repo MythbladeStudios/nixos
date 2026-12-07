@@ -1,12 +1,12 @@
 [keybinds]
 
-# Session / System
+# session / system
 
 "Mod+L" = "spawn noctalia msg session lock"
 "Mod+Escape" = "spawn noctalia msg panel-toggle session"
 "Mod+Shift+Slash" = "cheatsheet-toggle"
 
-# Programs
+# programs
 
 "Mod+B" = "spawn librewolf"
 "Mod+D" = "spawn equibop"
@@ -20,7 +20,7 @@
 "Mod+Shift+O" = "spawn obs"
 "Mod+Shift+S" = "spawn steam"
 
-# Noctalia
+# noctalia
 
 "Mod+V" = "spawn noctalia msg panel-toggle clipboard"
 "Mod+W" = "spawn noctalia msg panel-toggle wallpaper"
@@ -33,7 +33,7 @@
 "Mod+Apostrophe" = "spawn noctalia msg panel-toggle mythblade/carousel-cards:panel"
 "Mod+Period" = "spawn noctalia msg panel-toggle liamwh/emoji-picker:compact"
 
-# Navigation
+# navigation
 
 "Alt+Tab" = "spawn noctalia msg window-switcher"
 "Mod+Tab" = "overview-toggle"
@@ -41,7 +41,10 @@
 "Mod+WheelUp" = "workspace-previous"
 "Mod+WheelDown" = "workspace-next"
 
-# Focus / Move
+# focus / move
+
+"Mod+Minus" = "window-focus-or-output-left"
+"Mod+Equal" = "window-focus-or-output-right"
 
 "Mod+Up" = "window-focus-up"
 "Mod+Down" = "window-focus-down"
@@ -53,7 +56,7 @@
 "Mod+Shift+Left" = "window-move-left"
 "Mod+Shift+Right" = "window-move-right"
 
-# Window
+# window
 
 "Mod+P" = "window-toggle-floating"
 "Mod+Shift+P" = "window-toggle-pinned"
@@ -64,36 +67,36 @@
 "Mod+F" = "window-toggle-maximize"
 "Mod+Shift+F" = "window-toggle-fullscreen"
 
-# Workspaces
+# workspaces
 
 "Mod+Y" = "window-cycle-primary-extent"
 "Mod+Shift+Y" = "workspace-set-layout toggle scrolling dwindle stacking"
 
-"Mod+1" = "workspace-switch --name 1"
-"Mod+2" = "workspace-switch --name 2"
-"Mod+3" = "workspace-switch --name 3"
-"Mod+4" = "workspace-switch --name 4"
-"Mod+5" = "workspace-switch --name 5"
-"Mod+6" = "workspace-switch --name 6"
-"Mod+7" = "workspace-switch --name 7"
+"Mod+1" = "workspace-switch --index 1"
+"Mod+2" = "workspace-switch --index 2"
+"Mod+3" = "workspace-switch --index 3"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+6" = "workspace-switch --index 6"
+"Mod+7" = "workspace-switch --index 7"
 
-"Mod+8" = "workspace-switch --name 8"
-"Mod+9" = "workspace-switch --name 9"
-"Mod+0" = "workspace-switch --name 0"
+"Mod+8" = "workspace-switch --index 1 --output DP-2"
+"Mod+9" = "workspace-switch --index 2 --output DP-2"
+"Mod+0" = "workspace-switch --index 3 --output DP-2"
 
-"Mod+Shift+1" = "window-move-to-workspace --name 1"
-"Mod+Shift+2" = "window-move-to-workspace --name 2"
-"Mod+Shift+3" = "window-move-to-workspace --name 3"
-"Mod+Shift+4" = "window-move-to-workspace --name 4"
-"Mod+Shift+5" = "window-move-to-workspace --name 5"
-"Mod+Shift+6" = "window-move-to-workspace --name 6"
-"Mod+Shift+7" = "window-move-to-workspace --name 7"
+"Mod+Shift+1" = "window-move-to-workspace --index 1"
+"Mod+Shift+2" = "window-move-to-workspace --index 2"
+"Mod+Shift+3" = "window-move-to-workspace --index 3"
+"Mod+Shift+4" = "window-move-to-workspace --index 4"
+"Mod+Shift+5" = "window-move-to-workspace --index 5"
+"Mod+Shift+6" = "window-move-to-workspace --index 6"
+"Mod+Shift+7" = "window-move-to-workspace --index 7"
 
-"Mod+Shift+8" = "window-move-to-workspace --name 8"
-"Mod+Shift+9" = "window-move-to-workspace --name 9"
-"Mod+Shift+0" = "window-move-to-workspace --name 0"
+"Mod+Shift+8" = "window-move-to-workspace --index 1 --output DP-2"
+"Mod+Shift+9" = "window-move-to-workspace --index 2 --output DP-2"
+"Mod+Shift+0" = "window-move-to-workspace --index 3 --output DP-2"
 
-# Hardware / Media
+# hardware / media
 
 "XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
 "XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
@@ -108,7 +111,7 @@
 
 "Shift+F9" = { action = "spawn wpctl set-mute @DEFAULT_SOURCE@ toggle", repeat = false } # mute mic
 
-# Capture
+# capture
 
 "Mod+A" = "spawn noctalia msg annotate"
 "Mod+Shift+A" = "spawn noctalia msg screenshot-annotate"
