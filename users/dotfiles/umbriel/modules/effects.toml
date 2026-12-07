@@ -1,0 +1,8 @@
+[effects.preset.border_gradient]
+kind = "border"
+shader = "../shaders/border_gradient.glsl"
+palette = true
+
+[effects]
+border = "border_gradient"
+
