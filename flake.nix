@@ -15,10 +15,6 @@
       url = "github:noctalia-dev/luciole/cachix";
     };
 
-    millennium = { # modded steam client
-      url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
-    };
-
     nixpkgs = {
       url = "github:nixos/nixpkgs/nixos-26.11";
     };

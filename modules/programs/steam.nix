@@ -1,15 +1,12 @@
 { pkgs, inputs, ... }: {
 
-  nixpkgs.overlays = [
-    inputs.millennium.overlays.default
-    inputs.proton-cachyos.overlays.default
-  ];
+  nixpkgs.overlays = [ inputs.proton-cachyos.overlays.default ];
 
   hardware.steam-hardware.enable = true;
 
   programs.steam = {
     enable = true;
-    package = pkgs.millennium-steam; # modded steam client
+    package = pkgs.steamWithMillennium; # modded steam client
     remotePlay.openFirewall = true;
     localNetworkGameTransfers.openFirewall = true;
   };
