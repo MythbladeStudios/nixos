@@ -3,8 +3,8 @@
 # session / system
 
 "Mod+L" = "spawn noctalia msg session lock"
-"Mod+Escape" = "spawn noctalia msg panel-toggle session"
-"Mod+Shift+Slash" = "cheatsheet-toggle"
+"Mod+Escape" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+"Mod+Shift+Slash" = { action = "cheatsheet-toggle", repeat = false }
 
 # programs
 
@@ -22,21 +22,24 @@
 
 # noctalia
 
-"Mod+V" = "spawn noctalia msg panel-toggle clipboard"
-"Mod+W" = "spawn noctalia msg panel-toggle wallpaper"
+"Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
+"Mod+W" = { action = "spawn noctalia msg panel-toggle wallpaper", repeat = false }
 
-"Mod+Space" = "spawn noctalia msg panel-toggle launcher"
-"Mod+Comma" = "spawn noctalia msg panel-toggle control-center"
+"Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+Comma" = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
 "Mod+Slash" = "spawn noctalia msg settings-toggle"
 
-"Mod+Semicolon" = "spawn noctalia msg panel-toggle yuuto/calculator:panel"
-"Mod+Apostrophe" = "spawn noctalia msg panel-toggle mythblade/carousel-cards:panel"
-"Mod+Period" = "spawn noctalia msg panel-toggle liamwh/emoji-picker:compact"
+"Mod+Semicolon" = { action = "spawn noctalia msg panel-toggle yuuto/calculator:panel", repeat = false }
+"Mod+Apostrophe" = { action = "spawn noctalia msg panel-toggle mythblade/carousel-cards:panel", repeat = false }
+"Mod+Period" = { action = "spawn noctalia msg panel-toggle liamwh/emoji-picker:compact", repeat = false }
 
 # navigation
 
-"Alt+Tab" = "spawn noctalia msg window-switcher"
-"Mod+Tab" = "overview-toggle"
+"Alt+Tab" = { action = "spawn noctalia msg window-switcher", repeat = false }
+"Alt+Shift+Tab" = { action = "spawn noctalia msg window-switcher reverse", repeat = false }
+
+"Mod+Tab" = { action = "overview-toggle", repeat = false }
+"Mod+Shift+Tab" = { action = "overview-toggle spread", repeat = false }
 
 "Mod+WheelUp" = "workspace-previous"
 "Mod+WheelDown" = "workspace-next"
@@ -58,19 +61,19 @@
 
 # window
 
-"Mod+P" = "window-toggle-floating"
-"Mod+Shift+P" = "window-toggle-pinned"
+"Mod+P" = { action = "window-toggle-floating", repeat = false }
+"Mod+Shift+P" = { action = "window-toggle-pinned", repeat = false }
 
-"Mod+C" = "window-close"
-"Mod+MouseMiddle" = "window-close"
+"Mod+C" = { action = "window-close", repeat = false }
+"Mod+MouseMiddle" = { action = "window-close", repeat = false }
 
-"Mod+F" = "window-toggle-maximize"
-"Mod+Shift+F" = "window-toggle-fullscreen"
+"Mod+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
 
 # workspaces
 
-"Mod+Y" = "window-cycle-primary-extent"
-"Mod+Shift+Y" = "workspace-set-layout toggle scrolling dwindle stacking"
+"Mod+Y" = { action = "window-cycle-primary-extent", repeat = false }
+"Mod+Shift+Y" = { action = "workspace-set-layout toggle scrolling dwindle stacking", repeat = false }
 
 "Mod+1" = "workspace-switch --index 1"
 "Mod+2" = "workspace-switch --index 2"
