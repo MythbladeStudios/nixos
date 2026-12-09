@@ -1,0 +1,8 @@
+[output.eDP-1]
+mode = "1920x1200@60"
+position = [0, 0]
+scale = 1
+vrr = "fullscreen"
+workspaces = 7
+focus_at_startup = true
+

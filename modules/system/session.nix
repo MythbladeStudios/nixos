@@ -15,6 +15,7 @@ in
 
 {
   environment.sessionVariables = {
+    HOSTNAME = config.networking.hostName;
 
     GDK_BACKEND = "wayland,x11";
     SDL_VIDEODRIVER = "wayland";

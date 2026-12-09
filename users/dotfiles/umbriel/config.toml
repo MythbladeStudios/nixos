@@ -7,10 +7,12 @@ files = [
   "modules/inputs.toml",
   "modules/keybinds.toml",
   "modules/layouts.toml",
-  "modules/monitors.toml",
   "modules/rules.toml"
 ]
 
 [include.optional]
-files = ["noctalia.toml"]
+files = [
+  "hosts/$HOSTNAME.toml",
+  "noctalia.toml"
+]
 
