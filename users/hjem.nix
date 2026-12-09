@@ -5,6 +5,7 @@ let cursor-theme = "windows-11-concept-cursors"; in
 {
   imports = [ inputs.hjem.nixosModules.default ];
 
+  hjem.clobberByDefault = true;
   hjem.users.${username} = {
     directory = "/home/${username}";
 
