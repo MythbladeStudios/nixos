@@ -2,31 +2,31 @@
 
   imports = [ inputs.sonora.nixosModules.default ];
 
-  programs.sonora = {
-    enable = true;
-  };
+  programs.sonora.enable = true;
 
   programs.sonora.settings = {
-    font = "Adwaita Sans";
-    local_folders = [ "/home/${username}/Music/Vibin'" ];
-    added_nav = [ "settings" ];
-    close_to_tray = true;
+    appearance.theme = "noctalia";
+    appearance.rounding = "subtle";
 
-    discord_presence = true;
-    discord_name = "music";
-    discord_sonora_button = false;
-    discord_provider_button = false;
+    general.font = "Adwaita Sans";
+    general.close_to_tray = true;
+
+    library.folders = [ "/home/${username}/Music/Vibin'" ];
+    player_bar.time_left = true;
   };
 
-  programs.sonora.settings.appearance = {
-    theme = "noctalia";
-    rounding = "subtle";
-    player_bar_time_left = true;
+  programs.sonora.settings.discord = {
+    name = "music";
+    presence = true;
+    provider_button = false;
+    sonora_button = false;
+  };
 
-    visualizer_style = "bars";
-    visualizer_screens.cover = true;
-    visualizer_screens.lyrics = true;
-    visualizer_screens.queue = true;
+  programs.sonora.settings.visualizer = {
+    style = "bars";
+    screens.cover = true;
+    screens.lyrics = true;
+    screens.queue = true;
   };
 }
 
