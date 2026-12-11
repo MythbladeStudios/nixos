@@ -32,8 +32,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    sonora = { # music player
-      url = "github:sonorahq/sonora";
+    sonora = { # music player | switch to stable later
+      url = "github:sonorahq/sonora/5b031f598957cfec74e16ef6bec17749468a4202";
     };
 
     umbriel = { # window manager

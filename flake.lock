@@ -374,6 +374,7 @@
       "original": {
         "owner": "sonorahq",
         "repo": "sonora",
+        "rev": "5b031f598957cfec74e16ef6bec17749468a4202",
         "type": "github"
       }
     },
