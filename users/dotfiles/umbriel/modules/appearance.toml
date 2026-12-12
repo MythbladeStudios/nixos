@@ -30,3 +30,6 @@ titles = false
 shortcuts = false
 close_buttons = false
 
+[overview.spread]
+workspace_strip = false
+
