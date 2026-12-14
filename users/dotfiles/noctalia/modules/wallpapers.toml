@@ -12,7 +12,7 @@ directory = "/home/mythblade/Pictures/Wallpapers"
 per_monitor_directories = false
 
 [wallpaper.default]
-path = "/home/mythblade/Pictures/Wallpapers/last_of_us-ellie-01-1440p.jpg"
+path = "/home/mythblade/Pictures/Wallpapers/games/lastofus/ellie-guitar-1440p.jpg"
 
 [wallpaper.automation]
 enabled = true
