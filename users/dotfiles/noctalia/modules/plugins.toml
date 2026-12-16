@@ -12,7 +12,7 @@ enabled = [
   "yuuto/calculator"
 ]
 
-# Sources
+# sources
 
 [[plugins.source]]
 name = "official"
@@ -26,7 +26,7 @@ kind = "git"
 location = "https://github.com/noctalia-dev/community-plugins"
 enabled = true
 
-# Settings
+# settings
 
 [plugin_settings."nightwatch75/dns-switcher"]
 panel_placement = "floating"
@@ -44,5 +44,6 @@ panel_layer = "overlay"
 
 [plugin_settings."yuuto/calculator"]
 panel_placement = "floating"
+panel_position = "center"
 angle_unit = "deg"
 
