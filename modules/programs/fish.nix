@@ -15,10 +15,10 @@
 
         alias cat "bat --style=changes,numbers --paging=never"
         alias grep "grep --color=auto"
-        alias tree "eza --tree --icons --git-ignore --group-directories-first"
 
         alias ls "eza --icons=auto --group-directories-first"
         alias la "eza -la --icons=auto --group-directories-first --git"
+        alias lt "eza --tree --icons --git-ignore --group-directories-first"
         alias lc "eza --code"
 
         alias .. "cd .."
@@ -34,9 +34,7 @@
         alias nco "nix-store --optimize -vv"
         alias ns "nh search"
         alias nsh "nix-shell -p"
-
-        alias flu "sudo nix flake update --flake /etc/nixos"
-        alias flc "sudo nix flake check /etc/nixos"
+        alias nfu "sudo nix flake update --flake /etc/nixos"
 
         alias rs "nh os switch"
         alias rl "nixos-rebuild list-generations"
