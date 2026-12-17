@@ -8,11 +8,11 @@ transition = ["fade"]
 transition_duration = 1300
 transition_on_startup = true
 
-directory = "/home/mythblade/Pictures/Wallpapers"
+directory = "~/Pictures/Wallpapers"
 per_monitor_directories = false
 
 [wallpaper.default]
-path = "/home/mythblade/Pictures/Wallpapers/games/lastofus/ellie-guitar-1440p.jpg"
+path = "~/Pictures/Wallpapers/games/lastofus/ellie-guitar-1440p.jpg"
 
 [wallpaper.automation]
 enabled = true
