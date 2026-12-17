@@ -2,7 +2,6 @@
 auto_update = "official"
 enabled = [
   "cleboost/ssh-launcher",
-  "liamwh/emoji-picker",
   "nightwatch75/dns-switcher",
   "nightwatch75/file-search",
   "noctalia/timer",
