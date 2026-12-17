@@ -3,7 +3,10 @@
 let cursor-theme = "windows-11-concept-cursors"; in
 
 {
-  imports = [ inputs.hjem.nixosModules.default ];
+  imports = [
+    inputs.hjem.nixosModules.default
+    ./desktop-entries.nix
+  ];
 
   hjem.clobberByDefault = true;
   hjem.users.${username} = {
@@ -36,29 +39,6 @@ let cursor-theme = "windows-11-concept-cursors"; in
     xdg.data.files = {
       "icons/${cursor-theme}-dark".source = "${dotfiles}/cursors/${cursor-theme}-dark";
       "icons/${cursor-theme}-light".source = "${dotfiles}/cursors/${cursor-theme}-light";
-    };
-
-    files = { # hide apps in noctalia's launcher
-      ".local/share/applications/btop.desktop".text = ''
-        [Desktop Entry]
-        Type=Application
-        Name=btop++
-        NoDisplay=true
-      '';
-
-      ".local/share/applications/blueman-manager.desktop".text = ''
-        [Desktop Entry]
-        Type=Application
-        Name=blueman-manager
-        NoDisplay=true
-      '';
-
-      ".local/share/applications/dev.noctalia.Noctalia.desktop".text = ''
-        [Desktop Entry]
-        Type=Application
-        Name=Noctalia
-        NoDisplay=true
-      '';
     };
   };
 }
