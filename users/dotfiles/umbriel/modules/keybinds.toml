@@ -30,7 +30,7 @@
 "Mod+Slash" = "spawn noctalia msg settings-toggle"
 
 "Mod+Apostrophe" = { action = "spawn noctalia msg panel-toggle yuuto/calculator:panel", repeat = false }
-"Mod+Period" = { action = "spawn noctalia msg panel-toggle liamwh/emoji-picker:compact", repeat = false }
+"Mod+Period" = { action = "spawn noctalia msg panel-toggle launcher '/emj '", repeat = false }
 
 # navigation
 
