@@ -37,7 +37,7 @@
         alias nfu "sudo nix flake update --flake /etc/nixos"
 
         alias rs "nh os switch"
-        alias rl "nixos-rebuild list-generations"
+        alias rl "nh os info --fields id,confRev,nver,kernel,date"
 
         function command_newline --on-event fish_preexec --on-event fish_postexec
           contains $argv clear cls; or echo
