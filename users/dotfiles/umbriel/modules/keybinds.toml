@@ -2,23 +2,23 @@
 
 # session / system
 
-"Mod+L" = "spawn noctalia msg session lock"
+"Mod+L" = { action = "spawn noctalia msg session lock", repeat = false }
 "Mod+Escape" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
 "Mod+Shift+Slash" = { action = "cheatsheet-toggle", repeat = false }
 
 # programs
 
-"Mod+B" = "spawn librewolf"
-"Mod+D" = "spawn equibop"
-"Mod+E" = "spawn luciole"
-"Mod+M" = "spawn pandora_launcher"
-"Mod+O" = "spawn obsidian"
-"Mod+Q" = "spawn kitty"
-"Mod+S" = "spawn sonora"
+"Mod+B" = { action = "spawn librewolf", repeat = false }
+"Mod+D" = { action = "spawn equibop", repeat = false }
+"Mod+E" = { action = "spawn luciole", repeat = false }
+"Mod+M" = { action = "spawn pandora_launcher", repeat = false }
+"Mod+O" = { action = "spawn obsidian", repeat = false }
+"Mod+Q" = { action = "spawn kitty", repeat = false }
+"Mod+S" = { action = "spawn sonora", repeat = false }
 
-"Mod+Shift+D" = "spawn fluxer"
-"Mod+Shift+O" = "spawn obs"
-"Mod+Shift+S" = "spawn steam"
+"Mod+Shift+D" = { action = "spawn fluxer", repeat = false }
+"Mod+Shift+O" = { action = "spawn obs", repeat = false }
+"Mod+Shift+S" = { action = "spawn steam", repeat = false }
 
 # noctalia
 
@@ -27,7 +27,7 @@
 
 "Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
 "Mod+Comma" = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
-"Mod+Slash" = "spawn noctalia msg settings-toggle"
+"Mod+Slash" = { action = "spawn noctalia msg settings-toggle", repeat = false }
 
 "Mod+Apostrophe" = { action = "spawn noctalia msg panel-toggle yuuto/calculator:panel", repeat = false }
 "Mod+Period" = { action = "spawn noctalia msg panel-toggle launcher '/emj '", repeat = false }
@@ -118,9 +118,9 @@
 
 # capture
 
-"Mod+A" = "spawn noctalia msg annotate"
-"Mod+Shift+A" = "spawn noctalia msg screenshot-annotate"
+"Mod+A" = { action = "spawn noctalia msg annotate", repeat = false }
+"Mod+Shift+A" = { action = "spawn noctalia msg screenshot-annotate", repeat = false }
 
-"Mod+F11" = "spawn noctalia msg screenshot-region"
-"Mod+Shift+F11" = "spawn noctalia msg screenshot-fullscreen"
+"Mod+F11" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+"Mod+Shift+F11" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
 
