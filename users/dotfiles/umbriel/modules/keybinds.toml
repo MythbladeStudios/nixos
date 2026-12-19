@@ -45,6 +45,9 @@
 
 # focus / move
 
+"Mod+Shift+WheelUp" = "window-focus-left"
+"Mod+Shift+WheelDown" = "window-focus-right"
+
 "Mod+Minus" = "window-focus-or-output-left"
 "Mod+Equal" = "window-focus-or-output-right"
 
