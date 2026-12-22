@@ -19,7 +19,8 @@ default_scrolling_extent = 1.0
 
 [[window_rule]]
 match.app_id = [
-  "^librewolf$"
+  "^librewolf$",
+  "^bedrock-on-linux$" # temp
 ]
 
 default_scrolling_extent = 1.0
@@ -91,6 +92,7 @@ match.app_id = [
 
   "^Buckshot Roulette$",
 
+  "^minecraft[.]windows[.]exe$", # temp
   "^com[.]mojang[.]minecraft$",
   "^com[.]moonlight_stream[.]Moonlight$"
 ]
