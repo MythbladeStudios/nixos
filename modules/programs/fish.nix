@@ -2,7 +2,7 @@
 
   programs.fish.enable = true;
   hjem.users.${username} = {
-    packages = with pkgs.fishPlugins; [ bass autopair sponge ];
+    packages = with pkgs.fishPlugins; [ autopair sponge ];
 
     xdg.config.files."fish/config.fish".text = ''
       if status is-interactive
