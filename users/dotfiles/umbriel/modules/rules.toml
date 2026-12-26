@@ -117,7 +117,7 @@ default_floating = true
 match.app_id = [
   "^Aseprite$",
   "^blender$",
-  "^blockbench$"
+  "^net[.]blockbench[.]blockbench$"
 ]
 
 default_workspace = 4
