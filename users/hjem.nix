@@ -10,7 +10,6 @@ let cursor-theme = "windows-11-concept-cursors"; in
     ./user-dirs.nix
   ];
 
-  hjem.clobberByDefault = true;
   hjem.users.${username} = {
     directory = "/home/${username}";
 

@@ -4,8 +4,6 @@
     packages = [ pkgs.fastfetch ];
 
     xdg.config.files."fastfetch/config.jsonc" = {
-      type = "copy";
-      permissions = "644";
       generator = lib.generators.toJSON { };
       value = {
         logo = {
