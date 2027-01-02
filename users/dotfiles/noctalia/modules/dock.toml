@@ -48,7 +48,7 @@ pinned = [
   "blockbench"
 ]
 
-# atelier-02 | DP-2
+# atelier-01 | DP-2
 
 [dock.monitor.atelier-secondary]
 match = "DP-2"
