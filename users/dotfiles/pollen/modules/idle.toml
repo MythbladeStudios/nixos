@@ -23,9 +23,9 @@ timeout = 300 # 5m
 
 action = "command"
 command = '''
-noctalia msg notification-show '{"summary":"Status","body":"Waiting for user input - AFK","icon":"zzz"}'
+pollen-msg notification-show --icon zzz "Status" "Waiting for user input - AFK"
 '''
 resume_command = '''
-noctalia msg notification-show '{"summary":"Status","body":"No longer idle - Welcome Back","icon":"confetti"}'
+pollen-msg notification-show --icon confetti "Status" "No longer idle - Welcome Back"
 '''
 

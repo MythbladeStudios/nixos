@@ -30,6 +30,7 @@ blur = false
 
 [[window_rule]]
 match.app_id = [
+  "^dev[.]noctalia[.]Pollen[.]Calculator$",
   "^org[.]gnome[.]Decibels$", # audio Player
   "^proton[.]vpn[.]app[.]gtk$"
 ]
@@ -144,28 +145,13 @@ default_scrolling_extent = 1.0
 opacity = 1.0
 blur = false
 
-# noctalia
+# pollen
 
 [[window_rule]]
 match.app_id = [
-  "^dev[.]noctalia[.]Noctalia$", # settings
+  "^dev[.]noctalia[.]Pollen[.]Settings$$",
   "^dev[.]noctalia[.]UmbrielSharePicker$"
 ]
 
 default_floating = true
-
-[[layer_rule]]
-match.namespace = [
-  "^noctalia-bar-[^\"]+",
-  "^noctalia-notification",
-  "^noctalia-dock",
-  "^noctalia-panel",
-  "^noctalia-attached-panel",
-  "^noctalia-osd",
-  "^noctalia-desktop-widget-[^\"]*"
-]
-
-blur = true
-blur_ignore_alpha = 0.5
-blur_popups = true
 

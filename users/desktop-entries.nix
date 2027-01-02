@@ -1,7 +1,7 @@
 { username, ... }: {
 
   hjem.users.${username}.xdg.data.files = {
-    # hide apps in noctalia's launcher
+    # hide apps in pollen's launcher
     "applications/btop.desktop".text = ''
       [Desktop Entry]
       Type=Application
@@ -13,13 +13,6 @@
       [Desktop Entry]
       Type=Application
       Name=blueman-manager
-      NoDisplay=true
-    '';
-
-    "applications/dev.noctalia.Noctalia.desktop".text = ''
-      [Desktop Entry]
-      Type=Application
-      Name=Noctalia
       NoDisplay=true
     '';
 

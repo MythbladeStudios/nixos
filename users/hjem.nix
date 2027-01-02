@@ -21,7 +21,7 @@ let cursor-theme = "windows-11-concept-cursors"; in
     files."Pictures/Wallpapers".source = "${dotfiles}/wallpapers";
 
     xdg.config.files = {
-      "noctalia".source = "${dotfiles}/noctalia";
+      "pollen".source = "${dotfiles}/pollen";
       "umbriel".source = "${dotfiles}/umbriel";
     };
 

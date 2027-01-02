@@ -13,6 +13,6 @@ files = [
 [include.optional]
 files = [
   "hosts/$HOSTNAME.toml",
-  "noctalia.toml"
+  "pollen-theme.toml"
 ]
 

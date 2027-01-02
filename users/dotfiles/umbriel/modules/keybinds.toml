@@ -2,8 +2,8 @@
 
 # session / system
 
-"Mod+L" = { action = "spawn noctalia msg session lock", repeat = false }
-"Mod+Escape" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+"Mod+L" = { action = "session-lock", repeat = false }
+"Mod+Escape" = { action = "spawn pollen-msg panel-toggle session", repeat = false }
 "Mod+Shift+Slash" = { action = "cheatsheet-toggle", repeat = false }
 
 # programs
@@ -20,22 +20,22 @@
 "Mod+Shift+O" = { action = "spawn obs", repeat = false }
 "Mod+Shift+S" = { action = "spawn steam", repeat = false }
 
-# noctalia
+# panels
 
-"Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
-"Mod+W" = { action = "spawn noctalia msg panel-toggle wallpaper", repeat = false }
+"Mod+V" = { action = "spawn pollen-msg panel-toggle clipboard", repeat = false }
+"Mod+W" = { action = "spawn pollen-msg panel-toggle wallpaper", repeat = false }
 
-"Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
-"Mod+Comma" = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
-"Mod+Slash" = { action = "spawn noctalia msg settings-toggle", repeat = false }
+"Mod+Space" = { action = "spawn pollen-msg panel-toggle launcher", repeat = false }
+"Mod+Comma" = { action = "spawn pollen-msg panel-toggle control-center", repeat = false }
+"Mod+Slash" = { action = "spawn pollen-msg settings-toggle", repeat = false }
 
-"Mod+Apostrophe" = { action = "spawn noctalia msg panel-toggle yuuto/calculator:panel", repeat = false }
-"Mod+Period" = { action = "spawn noctalia msg panel-toggle launcher '/emj '", repeat = false }
+"Mod+Apostrophe" = { action = "spawn pollen-msg panel-toggle yuuto/calculator:panel", repeat = false }
+"Mod+Period" = { action = "spawn pollen-msg panel-toggle launcher '/emj '", repeat = false }
 
 # navigation
 
-"Alt+Tab" = { action = "spawn noctalia msg window-switcher", repeat = false }
-"Alt+Shift+Tab" = { action = "spawn noctalia msg window-switcher reverse", repeat = false }
+"Alt+Tab" = { action = "window-switcher-hold", repeat = false }
+"Alt+Shift+Tab" = { action = "window-switcher-hold reverse", repeat = false }
 
 "Mod+Tab" = { action = "overview-toggle", repeat = false }
 "Mod+Shift+Tab" = { action = "overview-toggle spread", repeat = false }
@@ -103,24 +103,24 @@
 
 # hardware / media
 
-"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
-"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
-"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioRaiseVolume" = { action = "spawn pollen-msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn pollen-msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn pollen-msg volume-mute-toggle", allow_when_locked = true, repeat = false }
 
-"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
-"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
-"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86AudioPlay" = { action = "spawn pollen-msg media-toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext" = { action = "spawn pollen-msg media-next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn pollen-msg media-previous", allow_when_locked = true }
 
-"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
-"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn pollen-msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn pollen-msg brightness-down", allow_when_locked = true }
 
-"Shift+F9" = { action = "spawn wpctl set-mute @DEFAULT_SOURCE@ toggle", repeat = false } # mute mic
+"XF86AudioMicMute" = { action = "spawn pollen-msg mic-mute-toggle", repeat = false }
 
 # capture
 
-"Mod+A" = { action = "spawn noctalia msg annotate", repeat = false }
-"Mod+Shift+A" = { action = "spawn noctalia msg screenshot-annotate", repeat = false }
+"Mod+A" = { action = "spawn pollen-msg annotate", repeat = false }
+"Mod+Shift+A" = { action = "spawn pollen-msg screenshot-annotate", repeat = false }
 
-"Mod+F11" = { action = "spawn noctalia msg screenshot-region", repeat = false }
-"Mod+Shift+F11" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
+"Mod+F11" = { action = "spawn pollen-msg screenshot-region", repeat = false }
+"Mod+Shift+F11" = { action = "spawn pollen-msg screenshot-output", repeat = false }
 

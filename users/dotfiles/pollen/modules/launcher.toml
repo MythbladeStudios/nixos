@@ -1,12 +1,12 @@
 [shell.launcher]
 layout = "startmenu"
-category_icons_only = true
+width = 650
 
-show_icons = true
+category_icons_only = true
 show_session_button = false
 
 fetch_exchange_rates = false
-provider_prefix = "/"
+sort_by_usage = false
 
 [shell.launcher.panels]
 ignored = [

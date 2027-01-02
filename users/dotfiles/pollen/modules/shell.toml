@@ -1,0 +1,57 @@
+[shell]
+avatar_path = "~/.config/pollen/avatars/lighthouse.jpg"
+settings_always_expanded = true
+corner_radius_scale = 0.5
+
+button_borders = false
+card_borders = false
+input_borders = false
+popup_borders = true
+
+date_format = "%A, %B %d"
+time_format = "%I:%M %p"
+
+[shell.font]
+family = "Adwaita Sans"
+
+[shell.material]
+background_opacity = 0.90
+
+[shell.mpris]
+blacklist = [
+  "ladybird",
+  "librewolf",
+  "showtime"
+]
+
+[shell.screen_corners]
+enabled = true
+size = 5
+
+[shell.panel]
+control_center_placement = "floating"
+control_center_position = "top_center"
+
+floating_offset = 10
+
+list_item_background = true
+open_near_click_control_center = true
+
+session_placement = "floating"
+session_position = "top_center"
+
+wallpaper_placement = "floating"
+wallpaper_position = "center"
+
+[shell.screenshot]
+annotate = true
+show_cursor = true
+directory = "~/Pictures/Screenshots"
+
+[backdrop]
+enabled = true
+tint_intensity = 0.45
+
+[control_center.media]
+show_visualizer = false
+

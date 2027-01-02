@@ -1,10 +1,7 @@
 [bar.main]
 position = "top"
-background_opacity = 0.90
 
-capsule_radius = 5
 radius = 5
-
 margin_ends = 10
 margin_edge = 10
 
@@ -15,6 +12,9 @@ start = []
 center = []
 end = []
 
+[bar.main.widget_background]
+radius = 5
+
 # atelier-01 | DP-1
 
 [bar.main.monitor.atelier-primary] # wip
@@ -24,7 +24,6 @@ enabled = true
 start = [
   "launcher",
   "workspaces",
-  "umbriel-companion",
   "privacy"
 ]
 
@@ -42,7 +41,7 @@ end = [
   "session"
 ]
 
-[bar.main.monitor.atelier-primary.dead_zone.actions]
+[bar.main.monitor.atelier-primary.empty_space.actions]
 scroll_down = "volume-down 5"
 scroll_up = "volume-up 5"
 
@@ -54,8 +53,7 @@ enabled = true
 
 start = [
   "launcher",
-  "workspaces",
-  "dns-switcher"
+  "workspaces"
 ]
 
 center = [
@@ -63,13 +61,12 @@ center = [
 ]
 
 end = [
-  "calculator",
   "network",
   "bluetooth",
   "session"
 ]
 
-[bar.main.monitor.atelier-secondary.dead_zone.actions]
+[bar.main.monitor.atelier-secondary.empty_space.actions]
 scroll_down = "brightness-down 5"
 scroll_up = "brightness-up 5"
 
@@ -78,12 +75,10 @@ scroll_up = "brightness-up 5"
 [bar.main.monitor.voyageur]
 match = "eDP-1"
 
-start = [ 
+start = [
   "launcher",
   "workspaces",
-  "umbriel-companion",
-  "privacy",
-  "dns-switcher"
+  "privacy"
 ]
 
 center = [
@@ -105,7 +100,7 @@ end = [
   "session"
 ]
 
-[bar.main.monitor.voyageur.dead_zone.actions]
+[bar.main.monitor.voyageur.empty_space.actions]
 scroll_down = "volume-down 5"
 scroll_up = "volume-up 5"
 

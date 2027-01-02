@@ -6,10 +6,9 @@ wallpaper_scheme = "m3-content"
 [theme.templates]
 enable_builtin_templates = true
 builtin_ids = [
-  "btop",
+  "calculator",
   "gtk3",
   "gtk4",
-  "kitty",
   "luciole",
   "umbriel",
   "qt"
@@ -19,7 +18,9 @@ enable_community_templates = true
 community_ids = [
   "bat",
   "blender",
+  "btop",
   "discord",
+  "kitty",
   "obs",
   "obsidian",
   "pandora-launcher",

@@ -8,27 +8,23 @@ warning_threshold = 20
 connect_when_enabled = true
 
 [brightness]
-enable_ddcutil = true
 minimum_brightness = 0.05
+scheduled_day_brightness = 0.8
 sync_all_monitors = true
 
-[brightness.monitor.DP-1] # atelier-01 | Primary
+[brightness.monitor.DP-1] # atelier-01 | primary
 backend = "ddcutil"
 
-[brightness.monitor.DP-2] # atelier-01 | Secondary
+[brightness.monitor.DP-2] # atelier-01 | secondary
 backend = "ddcutil"
 
-[brightness.monitor.eDP-1] # voyageur-02 | Laptop Display
+[brightness.monitor.eDP-1] # voyageur-02 | laptop
 backend = "backlight"
 backlight_device = "intel_backlight"
 
-[location]
-address = ""
-auto_locate = true
-
 [weather]
-enabled = true
-refresh_minutes = 30
-unit = "metric"
 effects = false
+
+[location]
+auto_locate = true
 
