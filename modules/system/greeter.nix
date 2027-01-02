@@ -8,7 +8,7 @@
 
     settings = {
       user.default = username;
-      session.default = "umbriel";
+      session.default = "pollen";
 
       appearance = {
         scheme = "Synced";
