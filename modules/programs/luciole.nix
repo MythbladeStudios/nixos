@@ -1,4 +1,4 @@
-{ inputs, pkgs, lib, username, ... }:
+{ pkgs, lib, username, ... }:
 
 let
   xcur-thumbnailer = pkgs.writeShellApplication {
@@ -18,10 +18,6 @@ let
 in
 
 {
-  imports = [ inputs.luciole.nixosModules.default ];
-
-  programs.luciole.enable = true;
-
   hjem.users.${username}.xdg = {
     config.files."luciole/config.toml".text = ''
       [browser]

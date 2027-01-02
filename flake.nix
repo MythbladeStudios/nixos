@@ -11,20 +11,17 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    luciole = { # file manager
-      url = "github:noctalia-dev/luciole/cachix";
-    };
-
     nixpkgs = {
       url = "github:nixos/nixpkgs/nixos-26.11";
     };
 
-    noctalia = { # desktop shell
-      url = "github:noctalia-dev/noctalia/cachix";
+    noctalia-greeter = { # will replace with pollen's login manager
+      url = "github:noctalia-dev/noctalia-greeter";
     };
 
-    noctalia-greeter = {
-      url = "github:noctalia-dev/noctalia-greeter";
+    pollen = { # noctalia stack
+      url = "github:noctalia-dev/pollen";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     proton-cachyos = {
@@ -34,10 +31,6 @@
 
     sonora = { # music player
       url = "github:sonorahq/sonora/stable";
-    };
-
-    umbriel = { # window manager
-      url = "github:noctalia-dev/umbriel/cachix";
     };
 
     yeetmouse = { # better mouse accel

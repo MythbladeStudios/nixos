@@ -1,9 +1,6 @@
-{ pkgs, inputs, username, ... }: {
+{ pkgs, username, ... }: {
 
   imports = [
-    inputs.noctalia.nixosModules.default
-    inputs.umbriel.nixosModules.default
-
     ../programs/btop.nix # resource monitor
     ../programs/fastfetch.nix
     ../programs/fish.nix
@@ -16,11 +13,6 @@
     ../programs/steam.nix
     ../programs/yeetmouse.nix # better mouse acceleration
   ];
-
-  programs = { # using ../users/dotfiles/noctalia & umbriel
-    noctalia.enable = true;
-    umbriel.enable = true;
-  };
 
   nixpkgs.config.allowUnfree = true;
   hjem.users.${username}.packages = with pkgs; [
