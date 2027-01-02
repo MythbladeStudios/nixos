@@ -8,7 +8,6 @@
     ./greeter.nix
     ./mimeapps.nix
     ./packages.nix
-    ./portals.nix
     ./services.nix
     ./session.nix
     ./zram.nix

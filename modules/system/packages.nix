@@ -8,6 +8,7 @@
     ../programs/kitty.nix
     ../programs/luciole.nix # file manager
     ../programs/nh.nix # yet another nix helper
+    ../programs/pollen.nix
     ../programs/sonora.nix # music player
     ../programs/starship.nix
     ../programs/steam.nix
